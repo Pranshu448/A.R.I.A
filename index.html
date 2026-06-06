@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARIA — AI Personal Assistant by Pranshu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-dot"></span>
+      ARIA
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#stack">Stack</a>
+    </div>
+    <a href="#demo" class="nav-cta">Watch Demo</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+
+    <div class="hero-tag">
+      <span class="tag-dot"></span>
+      Built with n8n + Google Gemini
+    </div>
+
+    <h1 class="hero-title">
+      Your life,<br />
+      <em>automated.</em>
+    </h1>
+
+    <p class="hero-sub">
+      ARIA is an AI-powered personal assistant that manages your emails, calendar,
+      tasks, notes, expenses, and searches the web — all through a single conversation.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#demo" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        Watch Demo
+      </a>
+      <a href="https://github.com" class="btn-ghost">View on GitHub →</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">12+</span>
+        <span class="stat-label">Integrated Tools</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">1</span>
+        <span class="stat-label">Conversation</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Possibilities</span>
+      </div>
+    </div>
+
+    <!-- floating chat mockup -->
+    <div class="chat-mockup">
+      <div class="chat-header">
+        <div class="chat-avatar">A</div>
+        <div>
+          <div class="chat-name">ARIA</div>
+          <div class="chat-status"><span class="status-dot"></span> Online</div>
+        </div>
+      </div>
+      <div class="chat-body">
+        <div class="msg msg-user">Send a meeting summary to Rahul and add it to my calendar for tomorrow 3pm</div>
+        <div class="msg msg-ai">
+          <span class="msg-icon"><i data-lucide="sparkles"></i></span>
+          Done! Email sent to Rahul and calendar event created for tomorrow at 3:00 PM — "Meeting Summary Review".
+        </div>
+        <div class="msg msg-user">Also log ₹450 lunch expense for today</div>
+        <div class="msg msg-ai">
+          <span class="msg-icon"><i data-lucide="sparkles"></i></span>
+          Logged! ₹450 added to your expense sheet under "Food – June 6".
+        </div>
+        <div class="chat-typing">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-label">CAPABILITIES</div>
+    <h2 class="section-title">Everything you need,<br /><em>one command away</em></h2>
+
+    <div class="features-grid">
+
+      <!-- GMAIL INTEGRATION (WIDE) -->
+      <div class="feature-card fc-wide">
+        <div class="fc-icon gmail-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/></svg>
+        </div>
+        <div class="fc-content">
+          <h3>Gmail Integration</h3>
+          <p>Send emails, read specific messages, or fetch your entire inbox — just by asking naturally.</p>
+          <div class="fc-tags">
+            <span>Send Message</span>
+            <span>Read Message</span>
+            <span>Get Many</span>
+          </div>
+        </div>
+        <div class="fc-demo">
+          <div class="gmail-preview">
+            <div class="email-thread">
+              <div class="email-item">
+                <div class="email-meta">
+                  <span class="sender">Anjali Sharma</span>
+                  <span class="time">10:42 AM</span>
+                </div>
+                <div class="email-subject">Draft presentation slides</div>
+                <div class="email-snippet">Hey Pranshu, can you take a look at these slides and forward them to my manager...</div>
+              </div>
+              <div class="email-item">
+                <div class="email-meta">
+                  <span class="sender">Rahul Verma</span>
+                  <span class="time">Yesterday</span>
+                </div>
+                <div class="email-subject">Sync action items</div>
+                <div class="email-snippet">Here is the summary from yesterday's action review. Let me know...</div>
+              </div>
+            </div>
+            <div class="highlight-command-bar">
+              <span class="ai-sparkle">✦</span>
+              <span class="command-text">"Forward the last email from Anjali to my manager"</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GOOGLE CALENDAR -->
+      <div class="feature-card">
+        <div class="fc-icon cal-icon">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Google Calendar</h3>
+        <p>Create events, check your schedule, or find a specific meeting — without ever opening the app.</p>
+        <div class="fc-tags">
+          <span>Create Event</span>
+          <span>Get Events</span>
+          <span>Check Schedule</span>
+        </div>
+        <div class="calendar-preview">
+          <div class="preview-days-grid">
+            <div class="day-col"><span>M</span><span class="day-num">08</span></div>
+            <div class="day-col active"><span>T</span><span class="day-num active-num">09</span></div>
+            <div class="day-col"><span>W</span><span class="day-num">10</span></div>
+            <div class="day-col"><span>T</span><span class="day-num">11</span></div>
+            <div class="day-col"><span>F</span><span class="day-num">12</span></div>
+          </div>
+          <div class="agenda-list">
+            <div class="agenda-item active-event">
+              <div class="agenda-time">3:00 PM</div>
+              <div class="agenda-details">
+                <div class="agenda-title">Meeting Summary Review</div>
+                <div class="agenda-desc">With Rahul Verma</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TASK MANAGER -->
+      <div class="feature-card">
+        <div class="fc-icon task-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Task Manager</h3>
+        <p>Full CRUD for your tasks. Create, retrieve, list, or delete — ARIA keeps you on track.</p>
+        <div class="fc-tags">
+          <span>Create</span>
+          <span>Get</span>
+          <span>List All</span>
+          <span>Delete</span>
+        </div>
+        <div class="tasks-preview">
+          <div class="task-item checked">
+            <span class="checkbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="task-title">Forward slides to manager</span>
+          </div>
+          <div class="task-item">
+            <span class="checkbox"></span>
+            <span class="task-title">Log ₹450 lunch expense</span>
+          </div>
+          <div class="task-item">
+            <span class="checkbox"></span>
+            <span class="task-title">Review action item lists</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SMART NOTES -->
+      <div class="feature-card">
+        <div class="fc-icon notes-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="2"/><polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="2"/><line x1="16" y1="13" x2="8" y2="13" stroke="currentColor" stroke-width="2"/><line x1="16" y1="17" x2="8" y2="17" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Smart Notes</h3>
+        <p>Create, update, and retrieve notes. ARIA remembers everything so you don't have to.</p>
+        <div class="fc-tags">
+          <span>Create Note</span>
+          <span>Update</span>
+          <span>Retrieve</span>
+        </div>
+        <div class="notes-preview">
+          <div class="notes-header">
+            <span class="notes-title-text">Sync Actions</span>
+            <span class="notes-date">Updated 10m ago</span>
+          </div>
+          <div class="notes-body">
+            <p>Meeting with <strong>Rahul</strong> action items summarized. Need to draft the presentation deck.</p>
+            <div class="notes-tags">
+              <span class="tag-label">#work</span>
+              <span class="tag-label">#notes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEB SEARCH -->
+      <div class="feature-card">
+        <div class="fc-icon search-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Web Search</h3>
+        <p>Real-time internet search baked in. Ask anything current — ARIA finds it instantly.</p>
+        <div class="fc-tags">
+          <span>Live Search</span>
+          <span>Real-time Data</span>
+        </div>
+        <div class="search-preview">
+          <div class="search-bar-mock">
+            <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span>"Current stock price of Google..."</span>
+            <span class="cursor-blink">|</span>
+          </div>
+          <div class="search-results-mock">
+            <div class="result-item">
+              <span class="result-source">Google Finance</span>
+              <span class="result-title">Alphabet Inc. (GOOGL)</span>
+              <span class="result-stat">$174.50 <span class="trend-up">+1.8%</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPENSE TRACKER (WIDE) -->
+      <div class="feature-card fc-wide">
+        <div class="fc-icon expense-icon">
+          <svg viewBox="0 0 24 24" fill="none"><line x1="12" y1="1" x2="12" y2="23" stroke="currentColor" stroke-width="2"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <div class="fc-content">
+          <h3>Expense Tracker</h3>
+          <p>Log expenses or get spending summaries — powered by Google Sheets as your database.</p>
+          <div class="fc-tags">
+            <span>Add Expense</span>
+            <span>Get Summary</span>
+            <span>Google Sheets</span>
+          </div>
+        </div>
+        <div class="fc-demo">
+          <div class="expense-donut-preview">
+            <div class="donut-chart-container">
+              <svg class="donut-svg" viewBox="0 0 100 100">
+                <circle class="donut-bg" cx="50" cy="50" r="40" />
+                <circle class="donut-segment donut-food" cx="50" cy="50" r="40" stroke-dasharray="100.5 251.2" stroke-dashoffset="0" />
+                <circle class="donut-segment donut-travel" cx="50" cy="50" r="40" stroke-dasharray="62.8 251.2" stroke-dashoffset="-100.5" />
+                <circle class="donut-segment donut-work" cx="50" cy="50" r="40" stroke-dasharray="50.2 251.2" stroke-dashoffset="-163.3" />
+                <circle class="donut-segment donut-other" cx="50" cy="50" r="40" stroke-dasharray="37.7 251.2" stroke-dashoffset="-213.5" />
+                <g class="donut-text">
+                  <text class="donut-total-num" x="50%" y="47%" text-anchor="middle">₹14,200</text>
+                  <text class="donut-total-lbl" x="50%" y="62%" text-anchor="middle">Spent</text>
+                </g>
+              </svg>
+            </div>
+            <div class="donut-labels">
+              <div class="donut-label-item"><span class="dot food"></span><span class="label-name">Food</span><span class="label-val">40%</span></div>
+              <div class="donut-label-item"><span class="dot travel"></span><span class="label-name">Travel</span><span class="label-val">25%</span></div>
+              <div class="donut-label-item"><span class="dot work"></span><span class="label-name">Work</span><span class="label-val">20%</span></div>
+              <div class="donut-label-item"><span class="dot other"></span><span class="label-name">Other</span><span class="label-val">15%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CALCULATOR -->
+      <div class="feature-card">
+        <div class="fc-icon calc-icon">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="2" width="16" height="20" rx="2" stroke="currentColor" stroke-width="2"/><line x1="8" y1="6" x2="16" y2="6" stroke="currentColor" stroke-width="2"/><line x1="8" y1="10" x2="10" y2="10" stroke="currentColor" stroke-width="2"/><line x1="14" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2"/><line x1="8" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="2"/><line x1="14" y1="14" x2="16" y2="14" stroke="currentColor" stroke-width="2"/><line x1="8" y1="18" x2="10" y2="18" stroke="currentColor" stroke-width="2"/><line x1="14" y1="18" x2="16" y2="18" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Calculator</h3>
+        <p>Complex math, unit conversions, financial calculations — all handled mid-conversation.</p>
+        <div class="fc-tags">
+          <span>Math</span>
+          <span>Finance</span>
+          <span>Conversions</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-label">HOW IT WORKS</div>
+    <h2 class="section-title">One message.<br /><em>Infinite actions.</em></h2>
+
+    <div class="flow">
+      <div class="flow-step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h4>You send a message</h4>
+          <p>Talk to ARIA naturally — no commands, no syntax, just plain language.</p>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h4>Gemini understands intent</h4>
+          <p>Google Gemini AI processes your request and decides which tools to use.</p>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h4>n8n executes the workflow</h4>
+          <p>n8n orchestrates the right integrations — Gmail, Calendar, Sheets, and more.</p>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <h4>You get results instantly</h4>
+          <p>A clean, human-readable response — with memory of your past conversations.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- architecture diagram -->
+    <div class="arch">
+      <div class="arch-node webhook-node">
+        <div class="arch-icon"><i data-lucide="zap"></i></div>
+        <span>Webhook</span>
+      </div>
+      <div class="arch-line"></div>
+      <div class="arch-node ai-node">
+        <div class="arch-icon"><i data-lucide="brain"></i></div>
+        <span>AI Agent</span>
+      </div>
+      <div class="arch-spokes">
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="mail"></i><span>Gmail</span></div>
+        </div>
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="calendar"></i><span>Calendar</span></div>
+        </div>
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="check-square"></i><span>Tasks</span></div>
+        </div>
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="file-text"></i><span>Notes</span></div>
+        </div>
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="credit-card"></i><span>Expenses</span></div>
+        </div>
+        <div class="spoke-group">
+          <div class="spoke-line"></div>
+          <div class="arch-tool"><i data-lucide="search"></i><span>Search</span></div>
+        </div>
+      </div>
+      <div class="arch-line"></div>
+      <div class="arch-node respond-node">
+        <div class="arch-icon"><i data-lucide="corner-up-left"></i></div>
+        <span>Response</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO VIDEO -->
+  <section class="demo-section" id="demo">
+    <div class="section-label">DEMO</div>
+    <h2 class="section-title">See ARIA in action</h2>
+    <div class="video-frame">
+      <iframe src="https://www.youtube.com/embed/QIojoFpcgTc?rel=0" title="ARIA AI Personal Assistant Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="stack" id="stack">
+    <div class="section-label">TECH STACK</div>
+    <h2 class="section-title">Built with the<br /><em>best tools</em></h2>
+    <div class="stack-slider">
+      <div class="stack-marquee">
+        <div class="stack-track">
+          <div class="stack-card">
+            <div class="stack-logo n8n-logo">n8n</div>
+            <h4>n8n</h4>
+            <p>Workflow automation & orchestration engine</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo gemini-logo">G</div>
+            <h4>Google Gemini</h4>
+            <p>LLM powering intent understanding & responses</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo gmail-logo"><i data-lucide="mail"></i></div>
+            <h4>Gmail API</h4>
+            <p>Send, read & manage emails programmatically</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo sheets-logo"><i data-lucide="file-spreadsheet"></i></div>
+            <h4>Google Sheets</h4>
+            <p>Expense database — simple, scalable, visual</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo cal-logo"><i data-lucide="calendar"></i></div>
+            <h4>Google Calendar</h4>
+            <p>Full calendar CRUD via natural language</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo webhook-logo"><i data-lucide="webhook"></i></div>
+            <h4>Webhook</h4>
+            <p>HTTP entry point — connect any chat interface</p>
+          </div>
+        </div>
+        <div class="stack-track">
+          <div class="stack-card">
+            <div class="stack-logo n8n-logo">n8n</div>
+            <h4>n8n</h4>
+            <p>Workflow automation & orchestration engine</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo gemini-logo">G</div>
+            <h4>Google Gemini</h4>
+            <p>LLM powering intent understanding & responses</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo gmail-logo"><i data-lucide="mail"></i></div>
+            <h4>Gmail API</h4>
+            <p>Send, read & manage emails programmatically</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo sheets-logo"><i data-lucide="file-spreadsheet"></i></div>
+            <h4>Google Sheets</h4>
+            <p>Expense database — simple, scalable, visual</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo cal-logo"><i data-lucide="calendar"></i></div>
+            <h4>Google Calendar</h4>
+            <p>Full calendar CRUD via natural language</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-logo webhook-logo"><i data-lucide="webhook"></i></div>
+            <h4>Webhook</h4>
+            <p>HTTP entry point — connect any chat interface</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-orb"></div>
+    <div class="cta-content">
+      <div class="section-label">GET IN TOUCH</div>
+      <h2>Interested in this project?</h2>
+      <p>Built by <strong>Pranshu</strong> — open to collaboration, feedback, and opportunities.</p>
+      <div class="cta-buttons">
+        <a href="mailto:your@email.com" class="btn-primary">Contact Me</a>
+        <a href="https://github.com" class="btn-ghost">GitHub Repo →</a>
+        <a href="https://linkedin.com" class="btn-ghost">LinkedIn →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="logo-dot"></span> ARIA — AI Personal Assistant
+    </div>
+    <div class="footer-right">Built by Pranshu · Powered by n8n + Gemini</div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
